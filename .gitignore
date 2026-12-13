@@ -1,0 +1,50 @@
+# Папки, генерируемые Unity (НЕ КОММИТИТЬ)
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Файлы, генерируемые Unity
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Настройки редактора Unity
+.vs/
+.vscode/
+.idea/
+
+# Запеченные (сгенерированные) файлы
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# Крэш-логи
+sysinfo.txt
+crashlytics-build.properties
+
+# Автоматически генерируемые файлы для пакетов
+/[Aa]ssets/[Aa]ssetStoreTools*
+/[Aa]ssets/[Pp]lugins/[Ee]ditor/JetBrains*
+
+# Временные файлы ОС
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
