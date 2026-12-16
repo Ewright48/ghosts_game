@@ -6,7 +6,19 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/SampleScene.unity
-    guid: 8c9cfa26abfee488c85f1582747f6a02
+    path: Assets/Scenes/Loc_Livingroom.unity
+    guid: 975d4afd39ff5a1418f40abb97928819
+  - enabled: 1
+    path: Assets/Scenes/Loc_Hallway.unity
+    guid: f81ed69277f7cae469e238fc2aafb6b1
+  - enabled: 1
+    path: Assets/Scenes/Loc_Kitchen.unity
+    guid: 6bf64a96a9391964990810ae0c42d6d3
+  - enabled: 1
+    path: Assets/Scenes/Loc_Library.unity
+    guid: 5c82f8613b93e374185c0d5fa85dfb01
+  - enabled: 1
+    path: Assets/Scenes/Loc_Bedroom.unity
+    guid: 468b39c23ee8ac741b3eabcefb7b7534
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
