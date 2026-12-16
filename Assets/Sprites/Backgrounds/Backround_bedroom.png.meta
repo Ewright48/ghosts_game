@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 400027335fdf262489eb73b10f223f99
+guid: 8316e1db3c31d774ba28d8bc0282ad1f
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 403406251705491713
-    second: Background_bedroom_0
+      213: -7820970632830240705
+    second: "\u043F\u0443\u0441\u0442\u0430\u044F \u0441\u043F\u0430\u043B\u044C\u043D\u044F01_0"
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -46,7 +46,7 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 1
+  spriteMode: 2
   spriteExtrude: 1
   spriteMeshType: 0
   alignment: 0
@@ -77,7 +77,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 0
+    textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -102,7 +102,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Background_bedroom_0
+      name: Backround_bedroom
       rect:
         serializedVersion: 2
         x: 0
@@ -110,15 +110,15 @@ TextureImporter:
         width: 223
         height: 93
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 101e31d39df299500800000000000000
-      internalID: 403406251705491713
+      spriteID: f38346f85a4567390800000000000000
+      internalID: -7820970632830240705
       vertices: []
       indices: 
       edges: []
@@ -127,7 +127,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 5e97eb03825dee720800000000000000
+    spriteID: 34e14e4578d2c174298d8d5ee0e018f5
     internalID: 0
     vertices: []
     indices: 
@@ -137,7 +137,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Background_bedroom_0: 403406251705491713
+      Backround_bedroom: -7820970632830240705
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

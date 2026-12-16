@@ -382,7 +382,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: "\u043F\u0440\u0435\u0434\u043C\u0435\u0442\u044B_10"
+      name: coridor
       rect:
         serializedVersion: 2
         x: 91
@@ -451,10 +451,10 @@ TextureImporter:
       name: library_table
       rect:
         serializedVersion: 2
-        x: 113
-        y: 65
-        width: 19
-        height: 18
+        x: 114
+        y: 66
+        width: 17
+        height: 17
       alignment: 9
       pivot: {x: 0.5, y: 0.17}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -539,9 +539,9 @@ TextureImporter:
       name: bed_orange
       rect:
         serializedVersion: 2
-        x: 33
+        x: 32
         y: 19
-        width: 27
+        width: 28
         height: 41
       alignment: 9
       pivot: {x: 0.5, y: 0.07}
@@ -605,9 +605,9 @@ TextureImporter:
       name: library_table02
       rect:
         serializedVersion: 2
-        x: 167
+        x: 168
         y: 22
-        width: 33
+        width: 31
         height: 22
       alignment: 9
       pivot: {x: 0.5, y: 0.11}
@@ -691,6 +691,7 @@ TextureImporter:
       bookcase_01: -8408093066369782315
       bookcase_02: -8419760226931209567
       commode_livingroom: 4341310826958376798
+      coridor: 6410410377977133596
       door: 4086742425899261059
       ficus_01: -9074423043330207952
       ficus_02: -1627655756
@@ -703,7 +704,6 @@ TextureImporter:
       wardrobe: -1515423977922924417
       washstand: 3821097097295058610
       watch: 5038142571084618951
-      "\u043F\u0440\u0435\u0434\u043C\u0435\u0442\u044B_10": 6410410377977133596
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
