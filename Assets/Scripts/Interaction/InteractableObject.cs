@@ -32,7 +32,7 @@ public class InteractableObject : MonoBehaviour
     public string noButtonLabel = "Нет";
 
     [Header("После использования")]
-    [TextArea] public string afterUseText; 
+    [TextArea] public string afterUseText;
 
     [Header("Последствия (Да)")]
     public ItemStateChange onYesStateChange;
@@ -67,7 +67,6 @@ public class InteractableObject : MonoBehaviour
         bool hasAfterUse = !string.IsNullOrEmpty(afterUseText);
         bool disable = onYesStateChange != null && onYesStateChange.disableAfterUse;
 
-     
         if (isUsed && hasAfterUse) return;
 
         if (hasAfterUse || disable)
@@ -92,6 +91,6 @@ public class InteractableObject : MonoBehaviour
 
     public void ApplyNoResult()
     {
-      
+        
     }
 }

@@ -15,6 +15,13 @@ public class PlayerMovement : MonoBehaviour
 
     private void Update()
     {
+      
+        if (InteractionUI.Instance != null && InteractionUI.Instance.IsOpen)
+        {
+            moveInput = Vector2.zero;
+            return;
+        }
+
         moveInput = Vector2.zero;
         if (Keyboard.current != null)
         {
@@ -23,7 +30,7 @@ public class PlayerMovement : MonoBehaviour
             if (Keyboard.current.dKey.isPressed || Keyboard.current.rightArrowKey.isPressed) moveInput.x = 1;
             if (Keyboard.current.aKey.isPressed || Keyboard.current.leftArrowKey.isPressed) moveInput.x = -1;
         }
-        
+
         if (moveInput.sqrMagnitude > 0.01f)
         {
             moveInput = moveInput.normalized;
@@ -32,6 +39,12 @@ public class PlayerMovement : MonoBehaviour
 
     private void FixedUpdate()
     {
-        rb.linearVelocity = moveInput * moveSpeed; 
+        if (InteractionUI.Instance != null && InteractionUI.Instance.IsOpen)
+        {
+            rb.linearVelocity = Vector2.zero;
+            return;
+        }
+
+        rb.linearVelocity = moveInput * moveSpeed;
     }
 }

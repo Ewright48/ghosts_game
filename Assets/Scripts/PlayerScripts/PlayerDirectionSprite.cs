@@ -1,15 +1,14 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-public class PlayerDirectionalSprite : MonoBehaviour
+public class PlayerDirectionSprite : MonoBehaviour
 {
     [Header("Спрайты направлений")]
-    [SerializeField] private Sprite spriteDown;
-    [SerializeField] private Sprite spriteUp;
-    [SerializeField] private Sprite spriteLeft;
-    [SerializeField] private Sprite spriteRight;
-
-    [SerializeField] private SpriteRenderer spriteRenderer;
+    public Sprite spriteDown;
+    public Sprite spriteUp;
+    public Sprite spriteLeft;
+    public Sprite spriteRight;
+    public SpriteRenderer spriteRenderer;
 
     private Vector2 lastDirection = Vector2.down;
 
@@ -21,40 +20,33 @@ public class PlayerDirectionalSprite : MonoBehaviour
 
     private void Update()
     {
-        Vector2 input = Vector2.zero;
+        // Не меняем спрайт при открытом окне выбора Да/Нет
+        if (InteractionUI.Instance != null && InteractionUI.Instance.IsOpen)
+            return;
 
-        if (Keyboard.current != null)
-        {
-            if (Keyboard.current.wKey.isPressed || Keyboard.current.upArrowKey.isPressed)
-                input.y = 1;
-            if (Keyboard.current.sKey.isPressed || Keyboard.current.downArrowKey.isPressed)
-                input.y = -1;
-            if (Keyboard.current.dKey.isPressed || Keyboard.current.rightArrowKey.isPressed)
-                input.x = 1;
-            if (Keyboard.current.aKey.isPressed || Keyboard.current.leftArrowKey.isPressed)
-                input.x = -1;
-        }
+        var kb = Keyboard.current;
+        if (kb == null || spriteRenderer == null) return;
 
-        if (input.sqrMagnitude > 0.01f)
+        Vector2 dir = Vector2.zero;
+
+        if (kb.wKey.isPressed || kb.upArrowKey.isPressed) dir.y = 1;
+        if (kb.sKey.isPressed || kb.downArrowKey.isPressed) dir.y = -1;
+        if (kb.dKey.isPressed || kb.rightArrowKey.isPressed) dir.x = 1;
+        if (kb.aKey.isPressed || kb.leftArrowKey.isPressed) dir.x = -1;
+
+        if (dir.sqrMagnitude > 0.01f)
         {
-            if (Mathf.Abs(input.x) > Mathf.Abs(input.y))
-                lastDirection = input.x > 0 ? Vector2.right : Vector2.left;
+            dir.Normalize();
+            lastDirection = dir;
+
+            if (Mathf.Abs(dir.x) >= Mathf.Abs(dir.y))
+            {
+                spriteRenderer.sprite = dir.x > 0 ? spriteRight : spriteLeft;
+            }
             else
-                lastDirection = input.y > 0 ? Vector2.up : Vector2.down;
+            {
+                spriteRenderer.sprite = dir.y > 0 ? spriteUp : spriteDown;
+            }
         }
-
-        UpdateSprite();
-    }
-
-    private void UpdateSprite()
-    {
-        if (lastDirection == Vector2.down)
-            spriteRenderer.sprite = spriteDown;
-        else if (lastDirection == Vector2.up)
-            spriteRenderer.sprite = spriteUp;
-        else if (lastDirection == Vector2.left)
-            spriteRenderer.sprite = spriteLeft;
-        else if (lastDirection == Vector2.right)
-            spriteRenderer.sprite = spriteRight;
     }
 }

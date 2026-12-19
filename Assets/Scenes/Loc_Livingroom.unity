@@ -2388,6 +2388,7 @@ GameObject:
   - component: {fileID: 1464292854}
   - component: {fileID: 1464292853}
   - component: {fileID: 1464292855}
+  - component: {fileID: 1464292856}
   m_Layer: 0
   m_Name: commode_livingroom
   m_TagString: Untagged
@@ -2516,6 +2517,34 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.24294227, y: 0.11510663}
   m_EdgeRadius: 0
+--- !u!114 &1464292856
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1464292852}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ddd346ed394fb54e861d1e3a802cfdf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InteractableObject
+  itemId: livingroom_commode
+  displayName: "\u041A\u043E\u043C\u043E\u0434"
+  interactionType: 0
+  inspectText: "\u0421\u0442\u0430\u0440\u044B\u0439 \u0434\u0435\u0440\u0435\u0432\u044F\u043D\u043D\u044B\u0439 \u043A\u043E\u043C\u043E\u0434. \u0412\u043D\u0443\u0442\u0440\u0438 \u043F\u0443\u0441\u0442\u043E."
+  yesText: 
+  noText: 
+  yesButtonLabel: "\u0414\u0430"
+  noButtonLabel: "\u041D\u0435\u0442"
+  afterUseText: 
+  onYesStateChange:
+    stateId: 
+    newSprite: {fileID: 0}
+    disableAfterUse: 0
+  worldEventOnYes: 
+  isUsed: 0
+  currentStateId: default
 --- !u!1 &1528809202
 GameObject:
   m_ObjectHideFlags: 0
